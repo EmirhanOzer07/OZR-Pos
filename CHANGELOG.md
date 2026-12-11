@@ -2,6 +2,54 @@
 
 ---
 
+## v2.3.11 — 2026-12-12
+
+### TR — Değişiklikler
+
+**Güncelleme**
+- Güncelleme indirildikten sonra program 30 saniye içinde kendiliğinden yeniden başlar; beklemek istemezseniz "Şimdi Yeniden Başlat"a basabilirsiniz.
+- Güncelleme teklifi yalnızca giriş ekranında gösterilir; satış sırasında karşınıza çıkmaz.
+- Program tamamen kapanmadan yeni sürüm kurulmaz; yeni sürüm açılamazsa önceki sürüme otomatik dönülür.
+- **Not:** Bu iyileştirmeler bir sonraki güncellemeden itibaren geçerlidir. Bu sürüme geçerken program kendiliğinden açılmazsa, OZR POS simgesine bir kez çift tıklamanız yeterlidir.
+
+**Fiş**
+- Her fişin altına "MALI DEGERI YOKTUR - BILGI FISIDIR" ibaresi eklendi.
+
+**Oturum**
+- Oturum süresi 3 günden 7 güne çıkarıldı; program kapatılmadan kullanılan kasalarda yeniden giriş daha seyrek istenir.
+- Oturum süresi dolduğunda kasadaki okutulmuş ürünler artık silinmez; yeniden giriş yaptıktan sonra kaldığınız yerden devam edersiniz.
+
+**Yetki ve Kayıt**
+- Ürün silme, toplu ürün yükleme (CSV) ve satış raporları yalnızca yönetici hesabıyla kullanılabilir. Kasiyerin kasa ekranındaki işlemleri değişmedi.
+- Ürün ekleme, fiyat değişikliği, ürün silme, toplu yükleme ve indirimler işlem kaydına yazılır.
+
+**Genel**
+- Güvenlik ve kararlılık iyileştirmeleri.
+
+### EN — Changes
+
+**Updates**
+- After an update is downloaded, the program restarts by itself within 30 seconds; press "Restart Now" if you don't want to wait.
+- The update offer is shown only on the login screen; it never interrupts a sale.
+- The new version is not installed until the program has fully closed; if the new version fails to start, the previous version is restored automatically.
+- **Note:** These improvements take effect from the next update onward. If the program does not reopen by itself after moving to this version, simply double-click the OZR POS icon once.
+
+**Receipt**
+- Every receipt now ends with the line "MALI DEGERI YOKTUR - BILGI FISIDIR" (no fiscal value — information receipt).
+
+**Session**
+- Session lifetime raised from 3 days to 7 days; registers left running are asked to log in again far less often.
+- When the session expires, items already scanned at the register are no longer cleared; after logging in again you continue where you left off.
+
+**Permissions and Logging**
+- Deleting products, bulk product import (CSV) and sales reports are available to the administrator account only. Cashier actions on the sales screen are unchanged.
+- Adding products, price changes, product deletion, bulk imports and discounts are recorded in the activity log.
+
+**General**
+- Security and stability improvements.
+
+---
+
 ## v2.3.10 — 2026-11-23
 
 ### TR — Değişiklikler

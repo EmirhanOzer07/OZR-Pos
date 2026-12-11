@@ -224,7 +224,7 @@ Summary: The app takes automatic backups every day and after every important ope
 
 Tüm sürüm notları için: [**CHANGELOG.md**](CHANGELOG.md)
 
-**Son sürüm / Latest:** v2.3.10 — Daha akıllı CSV ürün yükleme ve daha güvenli yedek geri yükleme / Smarter CSV product import and safer backup restore
+**Son sürüm / Latest:** v2.3.11 — Kendiliğinden yeniden başlayan güvenli güncelleme, fiş ibaresi ve yönetici yetkileri / Self-restarting safe updates, receipt notice and admin-only actions
 
 ---
 
