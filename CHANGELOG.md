@@ -2,6 +2,38 @@
 
 ---
 
+## v2.3.12 — 2026-12-18
+
+### TR — Değişiklikler
+
+**Şifre Sıfırlama**
+- Kasiyer şifresini unutursa yönetici, Yönetim → Personel ekranındaki "🔑 Şifre Sıfırla" düğmesiyle yeni bir şifre verebilir.
+- Yönetici şifresini unutursanız: kasanın başındayken OZR POS destek hattını arayın. Size 1 saat geçerli, tek kullanımlık bir kod verilir. Giriş ekranındaki "Şifremi unuttum?" bağlantısından bu kodla yeni şifrenizi belirlersiniz. Satış, ürün ve veresiye kayıtlarınız olduğu gibi kalır.
+- Kod 5 kez yanlış girilirse geçersiz olur; yeni kod istemeniz gerekir.
+- Destek koduyla sıfırlama lisanslı kurulumlarda kullanılabilir. Demo kullanıyorsanız destek hattını arayın, uzaktan yardımcı olunur.
+
+**Oturum Güvenliği**
+- Bir şifre değiştirildiğinde veya sıfırlandığında, o hesapla başka yerde açık kalmış oturumlar kapanır ve yeni şifreyle giriş istenir.
+
+**Genel**
+- Güvenlik ve kararlılık iyileştirmeleri.
+
+### EN — Changes
+
+**Password Reset**
+- If a cashier forgets their password, the administrator can set a new one with the "🔑 Şifre Sıfırla" (Reset Password) button under Management → Staff.
+- If you forget the administrator password: call OZR POS support while you are at the register. You will be given a single-use code valid for 1 hour. Use the "Şifremi unuttum?" (Forgot password?) link on the login screen to set a new password with that code. Your sales, products and credit-ledger records stay as they are.
+- A code becomes invalid after 5 wrong attempts; you will need to ask for a new one.
+- Resetting with a support code is available on licensed installations. If you are using the demo, call support for remote help.
+
+**Session Security**
+- When a password is changed or reset, any other sessions still open with that account are closed and the new password is required.
+
+**General**
+- Security and stability improvements.
+
+---
+
 ## v2.3.11 — 2026-12-12
 
 ### TR — Değişiklikler

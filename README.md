@@ -55,7 +55,7 @@
 | 🛒 Kasa | Barkod okuyucu, **çoklu sepet (3 kasa — aynı anda 3 müşteri)**, nakit/kart ödeme, isimle ürün arama, fiyat sorma, klavye kısayolları | Barcode scanner, **multiple parked carts (3 registers)**, cash/card payment, search by name, price check, keyboard shortcuts |
 | 📒 Veresiye | Müşteri borç defteri: kasadan veresiye satış ve tahsilat, borç limiti, fiş/makbuz, otomatik Excel defter yedeği | Customer credit ledger: credit sales and payments at checkout, credit limits, receipts, automatic Excel ledger backup |
 | 📦 Ürünler | Tekil ekleme veya Excel/CSV listesinden toplu yükleme (dosya başına 10.000 ürüne kadar; Türkçe karakterler ve farklı fiyat yazımları otomatik tanınır) | Single add or bulk Excel/CSV import (up to 10,000 products per file; Turkish characters and price formats recognised automatically) |
-| 👥 Personel | ADMIN ve KASİYER rolleri, şifre değiştirme | ADMIN and CASHIER roles, password management |
+| 👥 Personel | ADMIN ve KASİYER rolleri, şifre değiştirme, kasiyer şifresi sıfırlama, "Şifremi unuttum" | ADMIN and CASHIER roles, password management, cashier password reset, "Forgot password" |
 | 📊 Raporlar | Günlük/dönemsel ciro, nakit-kart-veresiye ayrımı | Daily/periodic revenue, cash/card/credit breakdown |
 | 💾 Yedekleme | Günlük + her işlemden sonra şifreli otomatik yedek, günlük Excel ürün listesi | Encrypted automatic daily and per-operation backups, daily Excel product list |
 | ♻️ Geri Yükleme | Günlük ve işlem yedeklerinden geri dönüş; öncesinde mevcut veri ayrıca yedeklenir | Restore from daily and per-operation backups; current data is backed up first |
@@ -159,9 +159,9 @@
 <details>
 <summary><strong>Verilerim nerede saklanıyor? / Where is my data stored?</strong></summary>
 
-**TR:** Tüm veriler şifrelenmiş olarak kendi bilgisayarınızda saklanır (veritabanı AES, yedekler AES-256). Satış, ürün, müşteri ve veresiye verileriniz bilgisayarınızdan çıkmaz. İnternet yalnızca lisans doğrulaması, güncelleme kontrolü ve destek amaçlı teknik sağlık raporu (sürüm, işletim sistemi, son yedek zamanı, hata özetleri gibi teknik bilgiler — işletme verisi içermez) için kullanılır. Ayrıntılar: [Gizlilik](https://emirhanozer07.github.io/ozrpos-site/gizlilik.html)
+**TR:** Tüm veriler şifrelenmiş olarak kendi bilgisayarınızda saklanır (veritabanı AES, yedekler AES-256). Satış, ürün, müşteri ve veresiye verileriniz bilgisayarınızdan çıkmaz. İnternet yalnızca lisans doğrulaması, güncelleme kontrolü, destek amaçlı teknik sağlık raporu (sürüm, işletim sistemi, son yedek zamanı, hata özetleri gibi teknik bilgiler — işletme verisi içermez) ve "Şifremi unuttum" kullanıldığında destek kodunun doğrulanması (yalnızca lisans anahtarı ve kod gönderilir; yeni şifreniz bilgisayarınızdan çıkmaz) için kullanılır. Ayrıntılar: [Gizlilik](https://emirhanozer07.github.io/ozrpos-site/gizlilik.html)
 
-**EN:** All data is stored locally on your computer, encrypted (AES database, AES-256 backups). Your sales, product, customer and credit-ledger data never leave your computer. The internet is used only for license validation, update checks and a technical health report for support (version, OS, last backup time, error summaries and similar technical information — no business data). Details: [Privacy](https://emirhanozer07.github.io/ozrpos-site/gizlilik.html)
+**EN:** All data is stored locally on your computer, encrypted (AES database, AES-256 backups). Your sales, product, customer and credit-ledger data never leave your computer. The internet is used only for license validation, update checks, a technical health report for support (version, OS, last backup time, error summaries and similar technical information — no business data) and, when "Forgot password" is used, verifying the support code (only the license key and the code are sent; your new password never leaves your computer). Details: [Privacy](https://emirhanozer07.github.io/ozrpos-site/gizlilik.html)
 </details>
 
 <details>
@@ -224,7 +224,7 @@ Summary: The app takes automatic backups every day and after every important ope
 
 Tüm sürüm notları için: [**CHANGELOG.md**](CHANGELOG.md)
 
-**Son sürüm / Latest:** v2.3.11 — Kendiliğinden yeniden başlayan güvenli güncelleme, fiş ibaresi ve yönetici yetkileri / Self-restarting safe updates, receipt notice and admin-only actions
+**Son sürüm / Latest:** v2.3.12 — Kasiyer şifresi sıfırlama ve "Şifremi unuttum" / Cashier password reset and "Forgot password"
 
 ---
 
