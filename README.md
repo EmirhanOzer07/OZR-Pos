@@ -57,7 +57,7 @@
 | 📦 Ürünler | Tekil ekleme veya Excel/CSV listesinden toplu yükleme (dosya başına 10.000 ürüne kadar; Türkçe karakterler ve farklı fiyat yazımları otomatik tanınır) | Single add or bulk Excel/CSV import (up to 10,000 products per file; Turkish characters and price formats recognised automatically) |
 | 👥 Personel | ADMIN ve KASİYER rolleri, şifre değiştirme, kasiyer şifresi sıfırlama, "Şifremi unuttum" | ADMIN and CASHIER roles, password management, cashier password reset, "Forgot password" |
 | 📊 Raporlar | Günlük/dönemsel ciro, nakit-kart-veresiye ayrımı | Daily/periodic revenue, cash/card/credit breakdown |
-| 💾 Yedekleme | Günlük + her işlemden sonra şifreli otomatik yedek, günlük Excel ürün listesi | Encrypted automatic daily and per-operation backups, daily Excel product list |
+| 💾 Yedekleme | Her gün ve ürün/veresiye değişikliklerinden sonra şifreli otomatik yedek, günlük Excel ürün listesi | Encrypted automatic backups daily and after product/credit changes, daily Excel product list |
 | ♻️ Geri Yükleme | Günlük ve işlem yedeklerinden geri dönüş; öncesinde mevcut veri ayrıca yedeklenir | Restore from daily and per-operation backups; current data is backed up first |
 | 🔄 Güncelleme | Yeni sürüm bildirimi gelir, tek onayla indirilip uygulanır | Update notification appears; one click downloads and applies it |
 | 🌙 Tema | Karanlık / Aydınlık tema | Dark / Light theme |
@@ -185,11 +185,11 @@
 
 **TR:** Evet — yedek aldıysanız. Detaylı kurtarma rehberi için: [**💾 Yedek ve Kurtarma Rehberi**](YEDEK_REHBERI.md)
 
-Özet: Uygulama her gün ve her önemli işlemden sonra otomatik yedek alır. Bu yedekleri Google Drive ile senkronize etmenizi öneririz. Bilgisayar değişirse lisans aktarımı için bizimle iletişime geçin — ücretsizdir.
+Özet: Uygulama her gün ve ürün/veresiye değişikliklerinden sonra otomatik yedek alır. Disk arızasına karşı bu yedekleri Google Drive ile senkronize etmenizi öneririz. Bilgisayar değişirse lisansınız verilerinizle birlikte taşınır; taşımada ücretsiz yardımcı oluruz.
 
 **EN:** Yes — if you have backups. See the full guide: [**💾 Backup & Recovery Guide**](YEDEK_REHBERI.md)
 
-Summary: The app takes automatic backups every day and after every important operation. We recommend syncing them to Google Drive. If you change computers, contact us for a free license transfer.
+Summary: The app takes automatic backups every day and after product/credit changes. We recommend syncing them to Google Drive in case the disk fails. If you change computers, your license moves together with your data; we help with the move free of charge.
 </details>
 
 <details>

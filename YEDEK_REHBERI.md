@@ -26,6 +26,8 @@ Uygulama otomatik olarak şunları yapar:
 
 Son 30 günlük yedek ve son 20 işlem yedeği saklanır.
 
+> Normal satışlardan sonra ayrıca yedek alınmaz; satışlar bir sonraki yedeğe girer. Bilgisayarın diski tamamen bozulursa son yedekten sonraki satışlar geri getirilemeyebilir.
+
 Yedekler şu konumda saklanır:
 ```
 C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS\yedek\
@@ -60,6 +62,8 @@ C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS\yedek\
 4. `C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS\yedek\` klasörünü ekleyin
 5. **Bitti.** Yedekler artık her gün otomatik olarak Drive'a yüklenir.
 
+> ⚠️ `yedek` klasörünün **tamamını** ekleyin: yedekleri açan anahtar (`dbkey.bak`) da bu klasördedir. Aynı sebeple bu klasörü kimseyle paylaşmayın ve Google hesabınızın şifresini kimseye vermeyin.
+
 **Ne kadar yer kaplar?** Uygulama maksimum 500 MB ile sınırlar, eski yedekler otomatik temizlenir.
 
 ---
@@ -68,10 +72,10 @@ C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS\yedek\
 
 Google Drive yedeğine ek olarak şunları **kağıda veya telefonda** not edin:
 
-- **Lisans aktivasyon kodunuz** (size e-posta ile iletildi)
 - **Yönetici hesabının kullanıcı adı ve şifresi**
+- **Yedeklerin durduğu Google hesabının adresi**
 
-Bu bilgiler bilgisayar değiştirmeniz gerektiğinde hayat kurtarır.
+Bu bilgiler bilgisayar değiştirmeniz gerektiğinde hayat kurtarır. Davetiye kodunu saklamanız gerekmez: kod tek kullanımlıktır, lisansınız yedeklerinizle birlikte taşınır.
 
 ---
 
@@ -162,13 +166,13 @@ Dosyanın adını değiştirmeyin.
 
 **Adım 5 — Uygulamayı çalıştırın**
 
-Uygulamayı açın. Uygulama `pending_restore.flag` dosyasını açılış sırasında otomatik algılar ve yedeği geri yükler. Bu süreçte herhangi bir şey yapmanıza gerek yoktur; açılış normalden biraz uzun sürebilir, uygulama doğrudan giriş ekranıyla açılır.
+Bilgisayarın **internete bağlı** olduğundan emin olun (ilk açılışta lisans doğrulanır), sonra uygulamayı açın. Uygulama `pending_restore.flag` dosyasını açılış sırasında otomatik algılar ve yedeği geri yükler. Bu süreçte herhangi bir şey yapmanıza gerek yoktur; açılış birkaç dakika sürebilir, programı kapatmayın. Sonuç ekranda bir mesajla gösterilir.
 
 ---
 
 **Adım 6 — Giriş yapın**
 
-Eski yönetici hesabınızla giriş yapın. Tüm verileriniz (ürünler, satışlar, personel) geri yüklenmiş olacaktır.
+Eski yönetici hesabınızla giriş yapın. Yedeğin alındığı ana kadarki tüm verileriniz (ürünler, satışlar, veresiye, personel) geri yüklenmiş olacaktır. Yazıcı ayarı ve hızlı ürün tuşları yedekte yer almaz; bunları yeniden ayarlayın.
 
 ---
 
@@ -181,16 +185,24 @@ Eski yönetici hesabınızla giriş yapın. Tüm verileriniz (ürünler, satış
 
 ---
 
-#### Senaryo C: Yeni bilgisayar aldınız 📞 Destek Gerekli
+#### Senaryo C: Yeni bilgisayar aldınız ⚠️ Orta
 
-Yeni bilgisayara geçişte **önce bizimle iletişime geçin.**
+Lisansınız verilerinizle birlikte taşınır; **yeni kod almanız gerekmez.** Yeni bilgisayara programı kurun ama taşıma bitmeden **açmayın**.
 
-1. **emirhann0077@gmail.com** adresine yazın, lisans aktarımı talep edin
-2. Size yeni bir **aktivasyon (davetiye) kodu** iletilir
-3. **Senaryo B'deki adımları** izleyin — tek farkla: Adım 2'de `market-key.bak` dosyasını **KOPYALAMAYIN** (eski bilgisayarın lisans kaydıdır; kopyalanırsa "Erişim Engellendi" ekranı görürsünüz). Yalnızca `dbkey.bak → .dbkey` ve `config.bak → config.properties` kopyalanacak.
-4. Uygulama verileri geri yükledikten sonra açılışta lisans aktivasyon ekranı çıkar — size iletilen davetiye kodunu ve market adınızı girin
+**Eski bilgisayar çalışıyorsa (hiçbir veri kaybolmaz):**
 
-Lisans aktarımı **ücretsizdir.**
+1. Eski bilgisayarda programı kapatın
+2. `C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS` klasörünün **tamamını** USB belleğe kopyalayın
+3. Yeni bilgisayarda bu klasörü `C:\Users\[KullanıcıAdınız]\AppData\Local\` içine koyun
+4. İnternete bağlı olarak programı açın, eski kullanıcı adı ve şifrenizle giriş yapın
+5. Ürünlerinizi, satışlarınızı ve veresiye defterinizi kontrol edin
+6. Bundan sonra **yalnızca yeni bilgisayarda** satış yapın; iki bilgisayardaki kayıtlar sonradan birleştirilemez. Eski bilgisayardaki klasörü en az bir ay saklayın
+
+**Eski bilgisayar açılmıyorsa:** Diski sağlamsa `MarketPOS` klasörü diskten kurtarılabilir; tamirciye format attırmadan önce bize yazın. Disk de bozulduysa **Senaryo B'deki adımları** aynen izleyin.
+
+**Bilgisayar çalındıysa:** Önce bizimle iletişime geçin; eski lisansı kapatıp size yeni kod verelim.
+
+> 📞 Taşımayı kendiniz yapmak istemezseniz **emirhann0077@gmail.com** adresine veya WhatsApp'tan yazın, uzaktan bağlanıp birlikte yapalım. Lisans aktarımı **ücretsizdir.**
 
 ---
 
@@ -246,6 +258,8 @@ OZR POS stores all your data (products, sales, staff) encrypted **on your own co
 
 The last 30 daily backups and the last 20 per-operation backups are kept.
 
+> Regular sales do not trigger a backup of their own; they are included in the next backup. If the disk fails completely, sales made after the last backup may not be recoverable.
+
 Backups are stored at:
 ```
 C:\Users\[YourUsername]\AppData\Local\MarketPOS\yedek\
@@ -274,6 +288,8 @@ If you double-click the `.zip` files in `gunluk\` or `islem\`, Windows says **"T
 3. Click the Drive icon in the system tray → Settings → **"Back up from computer"**
 4. Add: `C:\Users\[YourUsername]\AppData\Local\MarketPOS\yedek\`
 5. Done — backups sync to Drive automatically.
+
+> ⚠️ Add the **whole** `yedek` folder: the key that opens the backups (`dbkey.bak`) is in it too. For the same reason, do not share this folder with anyone and keep your Google password private.
 
 **Storage:** The app caps backups at 500 MB and auto-cleans old files.
 
@@ -341,11 +357,11 @@ C:\Users\[YourUsername]\AppData\Local\MarketPOS\yedek\gunluk\
 
 **Step 5 — Launch the app**
 
-Open the app. It will detect the flag file during startup and **automatically restore your database**. Startup may take a little longer than usual; the app then opens directly to the login screen.
+Make sure the computer is **connected to the internet** (the license is verified on first launch), then open the app. It will detect the flag file during startup and **automatically restore your database**. Startup can take a few minutes; do not close the app. The result is shown in a message.
 
 **Step 6 — Log in**
 
-Log in with your administrator account credentials. All your data will be restored.
+Log in with your administrator account credentials. All your data up to the moment of the backup (products, sales, credit accounts, staff) will be restored. Printer settings and quick-product buttons are not part of the backup; set them up again.
 
 ---
 
@@ -355,16 +371,24 @@ Log in with your administrator account credentials. All your data will be restor
 
 ---
 
-#### Scenario C: New computer 📞 Support Required
+#### Scenario C: New computer ⚠️ Intermediate
 
-When moving to a new computer, **contact us first.**
+Your license moves together with your data; **you do not need a new code.** Install the app on the new computer, but do **not** open it until the move is finished.
 
-1. Email **emirhann0077@gmail.com** to request a license transfer
-2. We will provide a new **activation (invitation) code**
-3. Follow **Scenario B** above with one difference: in Step 2, do **NOT** copy `market-key.bak` (it is the old computer's license record; copying it shows an "Access Denied" screen). Copy only `dbkey.bak → .dbkey` and `config.bak → config.properties`.
-4. After the data is restored, the app shows a license activation screen on startup — enter the invitation code and your store name
+**If the old computer still works (no data is lost):**
 
-License transfer is **free of charge.**
+1. Close the app on the old computer
+2. Copy the **whole** `C:\Users\[YourUsername]\AppData\Local\MarketPOS` folder to a USB drive
+3. On the new computer, put this folder into `C:\Users\[YourUsername]\AppData\Local\`
+4. With an internet connection, open the app and log in with your old username and password
+5. Check your products, sales and credit accounts
+6. From now on, sell **only on the new computer**; records from two computers cannot be merged later. Keep the folder on the old computer for at least a month
+
+**If the old computer does not start:** If its disk is intact, the `MarketPOS` folder can be recovered from it; contact us before letting anyone format it. If the disk has failed too, follow **Scenario B** exactly as written.
+
+**If the computer was stolen:** Contact us first; we will close the old license and give you a new code.
+
+> 📞 If you would rather not do the move yourself, email **emirhann0077@gmail.com** or message us on WhatsApp and we will do it together remotely. License transfer is **free of charge.**
 
 ---
 
@@ -395,4 +419,4 @@ The app is running and you can log in.
 
 ---
 
-*Son güncelleme / Last updated: 2026-12-19*
+*Son güncelleme / Last updated: 2026-12-20*
