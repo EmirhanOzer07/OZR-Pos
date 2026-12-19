@@ -19,8 +19,8 @@ Uygulama otomatik olarak şunları yapar:
 |-------|--------|
 | Her gün (gece 02:00) | Tam veritabanı yedeği — bilgisayar o saatte kapalı veya uykudaysa, açıldığında telafi edilir |
 | Her gün (akşam 22:00) | Tüm ürünlerin Excel listesi — kaçırılırsa telafi edilir |
-| Ürün ekleme, düzenleme, silme | Anlık işlem yedeği |
-| CSV ile toplu yükleme | Anlık işlem yedeği |
+| Ürün ekleme, düzenleme, silme | İşlem yedeği — arka planda, yaklaşık 15 saniye sonra; art arda yapılan değişiklikler tek yedekte birleşir |
+| CSV ile toplu yükleme | İşlem yedeği — arka planda, yaklaşık 15 saniye sonra |
 | Veresiye satış ve ödemeleri | Anlık işlem yedeği |
 | Yedekten geri dönmeden hemen önce | Mevcut verinin yedeği (listede "geri yukleme oncesi") |
 
@@ -199,6 +199,8 @@ Uygulama çalışıyor ve giriş yapabiliyorsunuz.
 4. Çift onay ekranını geçin — uygulama kendini kapatır
 5. **Uygulamayı yeniden açın** — açılışta yedek otomatik yüklenir ve sonucu ekranda bir mesajla gösterilir
 
+> **Dikkat:** Geri yükleme, programı yedeğin alındığı ana döndürür. O andan sonra yapılan satışlar, veresiye kayıtları ve ürün değişiklikleri de geri alınır.
+
 > Geri yüklemeden hemen önce mevcut verinizin yedeği otomatik alınır ve listede **"geri yukleme oncesi"** adıyla görünür. Yanlış tarihi seçtiyseniz bu yedeği geri yükleyerek eski halinize dönebilirsiniz.
 
 > Yedekler listesi boşsa `yedek\gunluk\` klasörünü kontrol edin; ZIP dosyaları orada olmalı.
@@ -232,8 +234,8 @@ OZR POS stores all your data (products, sales, staff) encrypted **on your own co
 |------|------|
 | Daily (02:00) | Full database backup — if the computer is off or asleep at that time, it is taken when it wakes up |
 | Daily (22:00) | Full product list as Excel — caught up if missed |
-| Product added, edited, deleted | Immediate per-operation backup |
-| Bulk CSV import | Immediate per-operation backup |
+| Product added, edited, deleted | Per-operation backup — in the background, after about 15 seconds; consecutive changes are combined into one backup |
+| Bulk CSV import | Per-operation backup — in the background, after about 15 seconds |
 | Credit (veresiye) sales and payments | Immediate per-operation backup |
 | Right before a restore | Backup of the current data (shown as "geri yukleme oncesi") |
 
@@ -366,6 +368,8 @@ The app is running and you can log in.
 4. Confirm twice — the app closes itself
 5. **Reopen the app** — the backup is applied during startup and the result is shown in a message
 
+> **Note:** A restore takes the app back to the moment the backup was made. Sales, credit records and product changes made after that moment are undone as well.
+
 > Right before restoring, the app automatically backs up your current data (listed as **"geri yukleme oncesi"**). If you picked the wrong date, restore that backup to get back to where you were.
 
 ---
@@ -381,4 +385,4 @@ The app is running and you can log in.
 
 ---
 
-*Son güncelleme / Last updated: 2026-11-23*
+*Son güncelleme / Last updated: 2026-12-19*

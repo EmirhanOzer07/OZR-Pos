@@ -224,7 +224,7 @@ Summary: The app takes automatic backups every day and after every important ope
 
 Tüm sürüm notları için: [**CHANGELOG.md**](CHANGELOG.md)
 
-**Son sürüm / Latest:** v2.3.12 — Kasiyer şifresi sıfırlama ve "Şifremi unuttum" / Cashier password reset and "Forgot password"
+**Son sürüm / Latest:** v2.3.13 — Elektrik kesintisine karşı veri koruması, arka planda yedekleme / Data protection against power cuts, background backups
 
 ---
 

@@ -2,6 +2,46 @@
 
 ---
 
+## v2.3.13 — 2026-12-19
+
+### TR — Değişiklikler
+
+**Elektrik Kesintisine Karşı Koruma**
+- Program elektrik kesintisi veya zorla kapatma nedeniyle düzgün kapanmadıysa, bir sonraki açılışta veritabanı kontrol edilip yenilenir. Açılış ekranında "Verileriniz korunuyor" yazısını görürseniz lütfen programı kapatmayın; kayıt miktarına ve bilgisayarın hızına göre birkaç dakika sürebilir.
+- Kesintiden hemen önceki son birkaç saniyede yapılan işlem kaydedilmemiş olabilir. Elektrik kesintisinden sonra son satışınızı kontrol etmenizi öneririz.
+
+**Yedekleme**
+- Ürün ekleme, düzenleme, silme ve toplu yükleme sonrasındaki yedek artık arka planda alınır; kayıtları çok olan marketlerde ürün kaydederken bekleme olmaz. Art arda yapılan değişiklikler tek yedekte birleşir ve yedek yaklaşık 15 saniye sonra listede görünür.
+- Yedek alınırken satış yapılsa bile yedekteki kayıtlar birbiriyle tutarlı kalır.
+- Yedekler için ayrılan alan dolduğunda önce eski işlem yedekleri silinir; günlük yedek geçmişiniz daha uzun korunur.
+
+**Geri Yükleme**
+- Geri yükleme yarıda kesilirse mevcut verileriniz korunur.
+- Geri yükleme hazırlanırken bir bekleme penceresi gösterilir; işlem bitince program kendiliğinden kapanır, yeniden açmanız yeterlidir.
+
+**Genel**
+- Kararlılık iyileştirmeleri.
+
+### EN — Changes
+
+**Protection Against Power Cuts**
+- If the app was not closed properly because of a power cut or a forced shutdown, the database is checked and rebuilt the next time it opens. If you see "Verileriniz korunuyor" (Your data is being protected) on the startup screen, please do not close the app; it can take a few minutes depending on the amount of data and the speed of the computer.
+- An action made in the last few seconds before the cut may not have been saved. We recommend checking your last sale after a power cut.
+
+**Backups**
+- The backup taken after adding, editing, deleting or bulk-importing products now runs in the background, so stores with a lot of data no longer wait while saving a product. Consecutive changes are combined into one backup, which appears in the list after about 15 seconds.
+- Records in a backup stay consistent with each other even if sales are made while it is being taken.
+- When the backup storage limit is reached, old per-operation backups are removed first, so your daily backup history is kept longer.
+
+**Restore**
+- If a restore is interrupted, your current data is preserved.
+- A waiting window is shown while a restore is being prepared; the app closes itself when it is done, and you only need to reopen it.
+
+**General**
+- Stability improvements.
+
+---
+
 ## v2.3.12 — 2026-12-18
 
 ### TR — Değişiklikler
