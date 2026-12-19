@@ -126,11 +126,15 @@ Dosya adlarına **dikkat edin** — nokta ile başlayanlar dahil:
 
 **Adım 3 — Yedek ZIP dosyalarını kopyalayın**
 
-Şu klasörü oluşturun ve Drive'daki ZIP yedek dosyalarını buraya kopyalayın:
+Drive'da `yedek` klasörünün içindeki **`gunluk` ve `islem`** klasörlerine bakın. İkisindekiler de tam yedektir (ürünler, satışlar, veresiye, personel). Dosya adındaki tarih ve saate göre **en yeni olanı** seçin; en yeni yedek çoğu zaman `islem` klasöründedir.
+
+> Adında `geri_yukleme_oncesi` geçen dosyayı seçmeyin; o, daha önceki bir geri yüklemeden hemen önceki veridir.
+
+Şu klasörü oluşturun ve seçtiğiniz ZIP dosyasını buraya kopyalayın (`islem` klasöründen gelse bile):
 ```
 C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS\yedek\gunluk\
 ```
-Bu klasörde `gunluk_TARIH.zip` formatında dosyalar olmalıdır. En son tarihlisi geri yükleme için kullanılacak.
+Dosyanın adını değiştirmeyin.
 
 ---
 
@@ -143,12 +147,13 @@ Bu klasörde `gunluk_TARIH.zip` formatında dosyalar olmalıdır. En son tarihli
    ```
    C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS\yedek\gunluk\gunluk_2026-05-31_02-00-00.zip
    ```
-   *(Köşeli parantezleri kendi Windows kullanıcı adınızla değiştirin, tarihi Drive'daki dosyaya göre ayarlayın)*
+   *(Köşeli parantezli kısmı kendi Windows kullanıcı adınızla, dosya adını Adım 3'te seçtiğiniz dosyanın adıyla değiştirin)*
 3. **Dosya → Farklı Kaydet** menüsüne tıklayın
 4. Şu ayarları yapın:
    - **Konum:** `C:\Users\[KullanıcıAdınız]\AppData\Local\MarketPOS\`
    - **Dosya adı:** `pending_restore.flag`
    - **Kayıt türü:** Tüm Dosyalar (\*.\*) — bu seçimi değiştirmeyi unutmayın
+   - **Kodlama:** UTF-8 — kullanıcı adınızda Türkçe harf varsa başka kodlamayla dosya okunamaz
 5. **Kaydet'e** tıklayın
 
 > **Not:** Dosyanın uzantısı `.flag` olmalı, `.flag.txt` olmamalıdır. Klasör görünümünde dosya adını kontrol edin.
@@ -307,7 +312,11 @@ Copy these files from your Google Drive `yedek` folder into `MarketPOS`. Pay att
 
 **Step 3 — Copy backup ZIP files**
 
-Create this folder and copy your ZIP backups from Drive into it:
+Look in both the **`gunluk` and `islem`** folders inside `yedek` on Drive. Both contain full backups (products, sales, credit accounts, staff). Pick the **newest one** by the date and time in the file name; it is often in `islem`.
+
+> Do not pick a file with `geri_yukleme_oncesi` in its name; it holds the data from just before an earlier restore.
+
+Create this folder and copy the chosen ZIP into it (even if it came from `islem`):
 ```
 C:\Users\[YourUsername]\AppData\Local\MarketPOS\yedek\gunluk\
 ```
@@ -317,7 +326,7 @@ C:\Users\[YourUsername]\AppData\Local\MarketPOS\yedek\gunluk\
 > Do this **before** launching the app.
 
 1. Open **Notepad**
-2. Type the full path to the ZIP backup you want to restore. Example:
+2. Type the full path to the ZIP you chose in Step 3. Example:
    ```
    C:\Users\[YourUsername]\AppData\Local\MarketPOS\yedek\gunluk\gunluk_2026-05-31_02-00-00.zip
    ```
@@ -325,6 +334,7 @@ C:\Users\[YourUsername]\AppData\Local\MarketPOS\yedek\gunluk\
    - **Location:** `C:\Users\[YourUsername]\AppData\Local\MarketPOS\`
    - **File name:** `pending_restore.flag`
    - **Save as type:** All Files (\*.\*)
+   - **Encoding:** UTF-8 — with another encoding the file cannot be read if your username has non-English letters
 4. Click **Save**
 
 > Check that the file is named `pending_restore.flag` and not `pending_restore.flag.txt`.
