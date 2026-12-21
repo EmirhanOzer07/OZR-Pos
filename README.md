@@ -54,7 +54,7 @@
 |---|---|---|
 | 🛒 Kasa | Barkod okuyucu, **çoklu sepet (3 kasa — aynı anda 3 müşteri)**, nakit/kart ödeme, isimle ürün arama, fiyat sorma, klavye kısayolları | Barcode scanner, **multiple parked carts (3 registers)**, cash/card payment, search by name, price check, keyboard shortcuts |
 | 📒 Veresiye | Müşteri borç defteri: kasadan veresiye satış ve tahsilat, borç limiti, fiş/makbuz, otomatik Excel defter yedeği | Customer credit ledger: credit sales and payments at checkout, credit limits, receipts, automatic Excel ledger backup |
-| 📦 Ürünler | Tekil ekleme veya Excel/CSV listesinden toplu yükleme (dosya başına 10.000 ürüne kadar; Türkçe karakterler ve farklı fiyat yazımları otomatik tanınır) | Single add or bulk Excel/CSV import (up to 10,000 products per file; Turkish characters and price formats recognised automatically) |
+| 📦 Ürünler | Tekil ekleme veya CSV dosyasıyla toplu yükleme (Excel listenizi "CSV olarak kaydet" ile hazırlayın; dosya başına 10.000 ürüne kadar; Türkçe karakterler ve farklı fiyat yazımları otomatik tanınır; yüklenmeyen satırlar için Masaüstüne Excel rapor) | Single add or bulk CSV import (save your Excel list as CSV; up to 10,000 products per file; Turkish characters and price formats recognised automatically; an Excel report on the Desktop for rows that were not imported) |
 | 👥 Personel | ADMIN ve KASİYER rolleri, şifre değiştirme, kasiyer şifresi sıfırlama, "Şifremi unuttum" | ADMIN and CASHIER roles, password management, cashier password reset, "Forgot password" |
 | 📊 Raporlar | Günlük/dönemsel ciro, nakit-kart-veresiye ayrımı | Daily/periodic revenue, cash/card/credit breakdown |
 | 💾 Yedekleme | Her gün ve ürün/veresiye değişikliklerinden sonra şifreli otomatik yedek, günlük Excel ürün listesi | Encrypted automatic backups daily and after product/credit changes, daily Excel product list |
@@ -175,9 +175,9 @@
 <details>
 <summary><strong>Kaç ürün eklenebilir? / How many products?</strong></summary>
 
-**TR:** Pratik bir ürün sınırı yoktur. Excel/CSV ile toplu yüklemede dosya başına 10.000 ürüne kadar yüklenir; daha büyük listeler birkaç dosyaya bölünerek yüklenebilir.
+**TR:** Pratik bir ürün sınırı yoktur. CSV ile toplu yüklemede dosya başına 10.000 ürüne kadar yüklenir; daha büyük listeler birkaç dosyaya bölünerek yüklenebilir.
 
-**EN:** There is no practical product limit. Bulk Excel/CSV import accepts up to 10,000 products per file; larger lists can be split into several files.
+**EN:** There is no practical product limit. Bulk CSV import accepts up to 10,000 products per file; larger lists can be split into several files.
 </details>
 
 <details>
@@ -224,7 +224,7 @@ Summary: The app takes automatic backups every day and after product/credit chan
 
 Tüm sürüm notları için: [**CHANGELOG.md**](CHANGELOG.md)
 
-**Son sürüm / Latest:** v2.3.13 — Elektrik kesintisine karşı veri koruması, arka planda yedekleme / Data protection against power cuts, background backups
+**Son sürüm / Latest:** v2.3.14 — Daha güvenli CSV ürün yükleme, yüklenmeyen satırlar için Masaüstüne Excel rapor / Safer CSV product import, an Excel report on the Desktop for rows that were not imported
 
 ---
 

@@ -2,6 +2,42 @@
 
 ---
 
+## v2.3.14 — 2026-12-22
+
+### TR — Değişiklikler
+
+**CSV ile Ürün Yükleme: Hiçbir Satır Sessizce Kaybolmaz**
+- Dosyadaki her dolu satır ya yüklenir ya da sebebiyle birlikte listelenir. Yükleme sonucunda; eklenen, sistemde zaten aynısı olan, dosyada tekrar eden, size sorulan ve hatalı satır sayıları ayrı ayrı gösterilir.
+- Yüklenmeyen ya da kontrol etmeniz gereken satır varsa Masaüstüne **"OZR Yükleme Raporu"** adlı bir Excel dosyası kaydedilir. Raporda her satırın Excel'deki satır numarası, sebebi ve ne yapmanız gerektiği yazar. Sonuç penceresindeki "📄 Raporu Aç" düğmesiyle hemen açabilirsiniz. Sorulara verdiğiniz cevaplar da rapora işlenir.
+- Şu satırlar artık yüklenmez ve raporda gösterilir: fiyatı 0 olanlar, fiyatı 1.000.000 TL ve üzeri olanlar (fiyat sütununda barkod olabilir), barkod yerine "YOK", "YENİ ÜRÜN" gibi yazı bulunanlar, binlik mi ondalık mı olduğu anlaşılamayan fiyatlar ve Excel'in bozduğu barkodlar (örneğin `8,69E+12`).
+- Excel'in bozduğu barkodları düzeltmeye çalışmayın: asıl Excel dosyanızı OZR POS destek hattına gönderin, size yüklemeye hazır dosya gönderilir.
+- Yüklenen ama kontrol etmeniz önerilen satırlar raporun "Dikkat" sayfasında listelenir: kuruşa yuvarlanan fiyatlar, baştaki 0'ı Excel'de silinmiş olabilecek barkodlar, adında "?" görünen ürünler.
+- Türkçe karakterli dosyalar, noktalı virgül/virgül/sekme ile ayrılmış dosyalar, üstünde market adı veya tarih satırı bulunan dosyalar ve hücre içinde alt satıra geçilmiş ürün adları doğru okunur.
+- Yalnız adı .csv yapılmış bir Excel dosyası seçilirse anlamsız hatalar yerine dosyayı CSV olarak nasıl kaydedeceğiniz söylenir.
+- Aynı barkod için sistemde zaten olan seçeneği seçtiğinizde kayıt değiştirilmez.
+
+**Genel**
+- Yükleme sonucu penceresi Esc tuşuyla veya pencereyi kapatarak da kapanır.
+- Kararlılık iyileştirmeleri.
+
+### EN — Changes
+
+**Product Import via CSV: No Row Is Silently Lost**
+- Every non-empty row in the file is either imported or listed with its reason. The result shows separately how many rows were added, already existed unchanged, were repeated in the file, were asked to you, and had errors.
+- If any row was not imported or needs checking, an Excel file named **"OZR Yükleme Raporu"** (import report) is saved to the Desktop. It lists each row's Excel row number, the reason and what to do. You can open it right away with the "📄 Raporu Aç" (Open Report) button in the result window. Your answers to the questions are also written into the report.
+- These rows are no longer imported and are shown in the report: price 0, price of 1,000,000 TL or more (the price column may contain a barcode), text such as "YOK" or "YENİ ÜRÜN" instead of a barcode, prices where it is unclear whether the separator is for thousands or decimals, and barcodes corrupted by Excel (for example `8,69E+12`).
+- Do not try to fix barcodes corrupted by Excel yourself: send your original Excel file to OZR POS support and you will receive a file ready to import.
+- Rows that were imported but should be checked are listed on the report's "Dikkat" (Attention) sheet: prices rounded to the kuruş, barcodes whose leading 0 may have been removed by Excel, and product names showing "?".
+- Files with Turkish characters, files separated by semicolon/comma/tab, files with a store name or date line above the header, and product names with a line break inside the cell are read correctly.
+- If you select an Excel file that was only renamed to .csv, you are told how to save it as CSV instead of getting meaningless errors.
+- When you choose the option that is already in the system for a barcode, the record is left unchanged.
+
+**General**
+- The import result window can also be closed with the Esc key or the window's close button.
+- Stability improvements.
+
+---
+
 ## v2.3.13 — 2026-12-19
 
 ### TR — Değişiklikler
