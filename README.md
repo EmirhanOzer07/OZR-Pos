@@ -24,25 +24,29 @@
 ## 📸 Ekran Görüntüleri / Screenshots
 
 ### Kasa / Satış Ekranı
-![Satış](docs/screenshots/satis.png)
+![Satış](docs/screenshots/kasa.webp)
 
 <details>
 <summary>Diğer ekranlar / More screenshots</summary>
 
 ### Giriş Ekranı
-![Giriş](docs/screenshots/giris.png)
+![Giriş](docs/screenshots/giris.webp)
+
+### Veresiye Defteri
+![Kasada veresiye](docs/screenshots/veresiye-kasa.webp)
+![Veresiye defteri](docs/screenshots/veresiye.webp)
 
 ### Ürün Yönetimi
-![Ürünler](docs/screenshots/urunler.png)
+![Ürünler](docs/screenshots/urunler.webp)
 
 ### Satış Raporları
-![Rapor](docs/screenshots/rapor.png)
+![Rapor](docs/screenshots/rapor.webp)
 
 ### Yedekleme
-![Yedek](docs/screenshots/yedek.png)
+![Yedek](docs/screenshots/yedek.webp)
 
 ### İlk Kurulum / 15 Gün Ücretsiz Demo
-![İlk Kurulum](docs/screenshots/ilk-kurulum.png)
+![İlk Kurulum](docs/screenshots/ilk-kurulum.webp)
 
 </details>
 
@@ -67,22 +71,11 @@
 
 ## 🎯 15 Günlük Ücretsiz Demo / 15-Day Free Trial
 
-![Demo](docs/screenshots/demo.png)
+![Demo](docs/screenshots/demo-hesap.webp)
 
 **TR:** İlk açılışta **"Demo Başlat"** butonuna tıklayın. 15 gün boyunca tüm özellikler tam olarak çalışır. Demo süresi dolduğunda lisans anahtarı ile aynı kurulumdan devam edin — verileriniz korunur.
 
 **EN:** Click **"Start Demo"** on first launch. All features work fully for 15 days. After the trial, enter your license key to continue from where you left off — your data is preserved.
-
-<details>
-<summary>Demo süreci ekranları / Demo flow screenshots</summary>
-
-### Kalan süre bildirimi / Days-remaining banner
-![Demo Banner](docs/screenshots/demo-banner.jpg)
-
-### Lisans aktivasyonu / License activation
-![Lisans Aktivasyonu](docs/screenshots/lisans-aktivasyon.jpg)
-
-</details>
 
 ---
 
