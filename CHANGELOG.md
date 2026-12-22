@@ -16,6 +16,21 @@
 - Yalnız adı .csv yapılmış bir Excel dosyası seçilirse anlamsız hatalar yerine dosyayı CSV olarak nasıl kaydedeceğiniz söylenir.
 - Aynı barkod için sistemde zaten olan seçeneği seçtiğinizde kayıt değiştirilmez.
 
+**Kasa**
+- Satış sürerken bir ürünün fiyatı değiştirilirse sepetteki satır da yeni fiyata güncellenir ve bildirim gösterilir.
+- Tartılı ürünlerde ekran, para üstü, fiş ve rapor aynı kuruşu gösterir.
+- Fiyat, adet veya verilen para kutusuna yanlışlıkla barkod okutulursa kabul edilmez.
+- Adet virgülle de yazılabilir: `1,5*` yazıp barkodu okutun.
+- Yüzde indirim uygulanmış sepetin ürünleri tek tek silinirse indirim sonraki müşteriye taşınmaz.
+- `7,5` gibi küsuratlı yüzde indirim, pencere yeniden açıldığında doğru görünür.
+
+**Lisans ve Güncelleme**
+- Demo süresi bittiğinde davetiye kodunuzu kilit ekranındaki "🔑 Lisans kodum var" düğmesiyle girebilirsiniz; verileriniz aynen kalır.
+- Program kilit ekranındayken de yeni sürüm varsa güncelleme teklif edilir.
+
+**Dosya Koruması**
+- Programın ayar veya lisans dosyası hasar görürse yedekteki sağlam kopyası kendiliğinden geri konur.
+
 **Genel**
 - Yükleme sonucu penceresi Esc tuşuyla veya pencereyi kapatarak da kapanır.
 - Kararlılık iyileştirmeleri.
@@ -31,6 +46,21 @@
 - Files with Turkish characters, files separated by semicolon/comma/tab, files with a store name or date line above the header, and product names with a line break inside the cell are read correctly.
 - If you select an Excel file that was only renamed to .csv, you are told how to save it as CSV instead of getting meaningless errors.
 - When you choose the option that is already in the system for a barcode, the record is left unchanged.
+
+**Checkout**
+- If a product's price is changed while a sale is in progress, the line in the cart is updated to the new price and a notification is shown.
+- For weighed products, the screen, change due, receipt and reports all show the same amount.
+- A barcode scanned by mistake into the price, quantity or cash received box is not accepted.
+- Quantities can also be typed with a comma: type `1,5*` and scan the barcode.
+- If the products of a cart with a percentage discount are removed one by one, the discount is not carried over to the next customer.
+- Fractional percentage discounts such as `7,5` are shown correctly when the window is reopened.
+
+**License and Updates**
+- When the demo period ends, you can enter your invitation code with the "🔑 Lisans kodum var" (I have a license code) button on the lock screen; your data stays as it is.
+- Updates are also offered while the app is on the lock screen.
+
+**File Protection**
+- If the app's settings or license file is damaged, the intact copy in the backup is put back automatically.
 
 **General**
 - The import result window can also be closed with the Esc key or the window's close button.
